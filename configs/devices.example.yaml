@@ -1,0 +1,44 @@
+﻿# Safe example configuration. Copy to devices.yaml and set local values.
+
+devices:
+  vm1_linux:
+    name: "VM1-Linux-Server"
+    type: "linux"
+    host: "linux-server.example.invalid"
+    port: 22
+    username: "REPLACE_WITH_USERNAME"
+    ssh_key_path: "~/.ssh/id_ed25519"
+    sudo_enabled: true
+    sudo_password: ""
+
+  vm2_windows:
+    name: "VM2-Windows-Server"
+    type: "windows"
+    host: "windows-server.example.invalid"
+    port: 5985
+    username: "REPLACE_WITH_USERNAME"
+    password: ""
+    transport: "ntlm"
+    winrm_scheme: "http"
+
+monitoring:
+  interval_seconds: 30
+  metrics_to_collect:
+    - cpu_percent
+    - memory_percent
+    - disk_percent
+    - network_io
+    - process_count
+    - load_average
+  thresholds:
+    cpu_warning: 70
+    cpu_critical: 85
+    memory_warning: 75
+    memory_critical: 90
+    disk_warning: 80
+    disk_critical: 90
+
+data_collection:
+  retention_days: 30
+  batch_size: 1000
+  storage_path: "../data/"
