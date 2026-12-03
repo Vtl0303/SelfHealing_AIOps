@@ -1,0 +1,2 @@
+# SelfHealing_AIOps
+HỆ THỐNG ĐA TÁC TỬ (MULTI-AGENT SYSTEM) KẾT HỢP HỌC MÁY TRONG CHẨN ĐOÁN SỰ CỐ VÀ TỰ ĐỘNG TÁI CẤU HÌNH MẠNG DOANH NGHIỆP
